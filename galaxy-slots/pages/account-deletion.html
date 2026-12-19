@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your Galaxy Slots account and data</title>
+<style>
+  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+         background: #FFF6E9; color: #263E42; max-width: 760px;
+         margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.2rem; margin-top: 1.8em; }
+  a { color: #C64B38; } code { background: #fff; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Delete your Galaxy Slots account and data</h1>
+<p>Galaxy Slots (the “App”), published by NTC EduLab, can be played free as a guest without
+an account. If you signed in with Google, your game state (credit, bonus, medals, bets,
+language, and sound settings) is synced to Cloud Firestore under your account. This page
+explains how to delete that data and your account.</p>
+
+<h2>Delete in the App (recommended)</h2>
+<p>In the App's <strong>Settings</strong>, <strong>delete cloud data</strong> and
+<strong>delete account</strong> are two separate actions:</p>
+<ol>
+  <li>Open Galaxy Slots and sign in with the Google account you want to delete data for.</li>
+  <li>Open <strong>Settings</strong>.</li>
+  <li>Choose <strong>Delete cloud data</strong> to remove only your synced game state from
+  Cloud Firestore while keeping your account, <em>or</em></li>
+  <li>Choose <strong>Delete account</strong> and confirm to delete your account entirely.</li>
+</ol>
+
+<h2>What is deleted</h2>
+<ul>
+  <li><strong>Delete cloud data:</strong> your synced game state stored in Cloud Firestore
+  under your account is deleted. Your Firebase account remains, and you can keep playing and
+  syncing new game state.</li>
+  <li><strong>Delete account:</strong> your Firebase account (created when you signed in with
+  Google) and your synced game state in Cloud Firestore are deleted. This cannot be undone;
+  if you sign in again later, a new account with empty game state is created.</li>
+</ul>
+<p>Data stored only on your device — guest game state and trial counters — is not sent to us
+and is removed when you clear the App's data or uninstall the App.</p>
+
+<h2>Purchases</h2>
+<p>Deleting cloud data or your account does not cancel or refund the optional one-time
+<code>full_unlock</code> purchase. Your purchase entitlement is handled by Google Play and
+remains tied to your Google Play account, so it can be restored through Google Play.</p>
+
+<h2>Request deletion by email</h2>
+<p>If you cannot access the App, email
+<a href="mailto:ntcuongjp@gmail.com">ntcuongjp@gmail.com</a> from the Google account email
+you used to sign in, with the subject “Galaxy Slots account deletion”. We will delete your
+Firebase account and synced game state and confirm by reply, normally within 30 days.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:ntcuongjp@gmail.com">ntcuongjp@gmail.com</a> ·
+<a href="privacy.html">Privacy Policy</a></p>
+</body>
+</html>
