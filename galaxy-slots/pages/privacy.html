@@ -4,81 +4,100 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Galaxy Slots</title>
-<style>
-  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-         background: #FFF6E9; color: #263E42; max-width: 760px;
-         margin: 0 auto; padding: 32px 20px 64px; line-height: 1.65; }
-  h1 { font-size: 1.7rem; } h2 { font-size: 1.2rem; margin-top: 1.8em; }
-  a { color: #C64B38; } code { background: #fff; padding: 1px 5px; border-radius: 4px; }
-</style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+background:#0B1026;color:#E8EAF6;max-width:760px;margin:0 auto;padding:32px 20px 64px;line-height:1.65}
+h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:1.8em;color:#FFD34D}
+a{color:#FFD34D}code{background:#1A2145;padding:1px 5px;border-radius:4px}</style>
 </head>
 <body>
 <h1>Privacy Policy — Galaxy Slots</h1>
-<p><strong>Effective date:</strong> December 19, 2026</p>
-<p>Galaxy Slots (the “App”) is a slot-machine-style game for entertainment, published by
-NTC EduLab (“we”, “us”). This policy explains what data the App handles and why.</p>
+<p><strong>Effective date:</strong> 19 December 2026<br>
+<strong>App:</strong> Galaxy Slots (<code>com.ntcedulab.galaxyslots</code>), Android<br>
+<strong>Developer:</strong> NTC EduLab<br>
+<strong>Contact:</strong> <a href="mailto:ntcuongjp@gmail.com">ntcuongjp@gmail.com</a></p>
+<p>Galaxy Slots is a simulated slot game (Fruit Machine and Pachislot) played with
+<strong>virtual points only</strong>. There is <strong>no real-money gambling, no cash-out and
+no prizes</strong> of any kind. The app contains <strong>no ads</strong> and no advertising or
+tracking SDKs, and we do not sell personal data. It is intended for users aged
+<strong>13 and over</strong>.</p>
 
-<h2>Virtual points only — no real-money gambling</h2>
-<p>The App is free to play as a guest. All credits, medals, bonuses and other points in the
-App are virtual game points only. They have no monetary value and cannot be bought with,
-exchanged for, or withdrawn as real money. The App offers no real-money gambling, deposits,
-withdrawals, or prizes.</p>
+<h2>1. Playing as a guest (default)</h2>
+<p>No account is required. As a guest, your game state — CREDIT, BONUS-WIN, medals, balls,
+bets, language and sound settings — and your free-trial counters (50 valid Fruit
+Machine plays, 50 valid normal Pachislot games and 500 Pachinko balls) are stored <strong>only on your
+device</strong>. We do not receive them. Resetting game data in Settings, clearing the
+app's data, or uninstalling the app removes this local data (subject to your
+device's own backup settings, which are controlled by you and your device
+provider, not by us). Because trial counters are local, uninstalling or clearing
+app data resets the free trial.</p>
 
-<h2>Data we collect</h2>
-<p><strong>Guest play:</strong> You can play without an account. In guest mode your game state
-is stored only on your device, and trial counters (such as how much of a free trial you have
-used) are also stored locally on your device. We do not receive this data.</p>
-<p><strong>Optional Google sign-in:</strong> If you choose to sign in with Google (through
-Firebase Authentication), we receive your Google account email address, display name, and a
-Firebase user ID. Sign-in is optional and is used only to sync your game state across devices.</p>
-<p><strong>Synced game state:</strong> When you are signed in, the App stores your game state
-in Cloud Firestore under your account — including credit, bonus, medals, bets, language, and
-sound settings — so it can be restored on your devices. Security rules restrict this data so
-that only your authenticated account can read or write it.</p>
-<p><strong>Purchases:</strong> The App offers one optional in-app purchase through Google Play
-Billing: <code>full_unlock</code>, a one-time purchase (US$0.99, or the local-currency price
-shown by Google Play). Google Play processes the payment; we do not receive or store your
-payment card details. Your purchase entitlement is handled by Google Play.</p>
-<p>We do not show ads in the App.</p>
-
-<h2>How we use data</h2>
+<h2>2. Optional Google sign-in and sync (free)</h2>
+<p>Sync is optional and free; the games are fully playable without it. If you choose
+to sign in with Google in Settings, we collect and store, through our cloud
+provider Google Firebase (Firebase Authentication and Cloud Firestore):</p>
 <ul>
-  <li>To provide guest play and keep your game state on your device.</li>
-  <li>To authenticate you (only if you sign in) and sync your game state across devices.</li>
-  <li>To restore your purchase entitlement through Google Play.</li>
+<li>your <strong>name, email address and Google account user ID</strong>, to identify your
+account and show who is signed in;</li>
+<li>your <strong>synced game state</strong> — CREDIT, BONUS-WIN, medals, balls, bets, bet step,
+Pachislot and Pachinko state, language and sound settings — so it can sync between your devices.</li>
 </ul>
-<p>We do not sell your personal data.</p>
+<p>Trial counters and the Full Unlock entitlement are <strong>not</strong> synced: trial
+counters stay on each device, and the entitlement is held by Google Play (§3).
+Synced data is used only to provide sign-in and sync, is transmitted over encrypted
+connections (HTTPS/TLS), is protected by access rules so a signed-in user can access
+only their own data, and is not sold or shared for advertising or marketing. Our
+cloud provider processes it on our behalf to store and deliver your synced data.</p>
+<p>You can stop syncing at any time by turning sync off or signing out in Settings.
+Signing out does not by itself delete data already synced; see §5 for deletion.</p>
 
-<h2>Service providers</h2>
-<p>The App uses Google Firebase (Firebase Authentication and Cloud Firestore) for optional
-sign-in and sync, and Google Play Billing for the optional purchase. These providers process
-data on our behalf under their own privacy terms:
-<a href="https://firebase.google.com/support/privacy">Firebase Privacy</a> and
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>3. Purchases</h2>
+<p>Galaxy Slots is free to download with the free trial described in §1. A one-time
+in-app purchase (<code>full_unlock</code>, US$0.99 or local equivalent) unlocks all three games
+permanently. Payments are processed by <strong>Google Play Billing</strong>; we never see or
+store your card or payment details. Google provides only the purchase/entitlement
+status needed to unlock the app and restore your purchase. Refunds are handled under
+Google Play's policies. The purchase buys unlimited play of the three games only — it
+does not buy credits, medals, balls, or anything redeemable for money or prizes.</p>
 
-<h2>Data retention and deletion</h2>
-<p>Guest data and trial counters stay on your device until you clear the App's data or
-uninstall the App. Synced game state is kept while your account exists.</p>
-<p>In the App's Settings, <strong>delete cloud data</strong> and <strong>delete account</strong>
-are separate actions:</p>
+<h2>4. Fonts</h2>
+<p>The app loads display fonts from Google Fonts. When fonts are fetched, Google may
+receive standard request information such as your IP address and device/browser
+details, handled under Google's own privacy policy. No game data or account data is
+sent with font requests.</p>
+
+<h2>5. Deleting your data and account</h2>
+<p>Settings offers two separate options when you are signed in:</p>
 <ul>
-  <li><strong>Delete cloud data</strong> removes your synced game state from Cloud Firestore
-  but keeps your account.</li>
-  <li><strong>Delete account</strong> removes your Firebase account and your synced game
-  state. See <a href="account-deletion.html">Delete your Galaxy Slots account and data</a>
-  for details, including how to request deletion by email.</li>
+<li><strong>Delete cloud data</strong> — deletes your synced game state from our cloud
+storage and pauses sync so it is not recreated. Your account and the data on your
+device remain.</li>
+<li><strong>Delete account</strong> — deletes your synced game state <em>and</em> your Galaxy
+Slots account record (name, email address, user ID) from our cloud storage, and
+signs you out. Data stored only on a device remains until you reset game data or
+uninstall.</li>
 </ul>
-<p>Deleting cloud data or your account does not cancel or refund a Google Play purchase;
-your purchase entitlement remains handled by Google Play.</p>
+<p>Instructions, including how to request deletion by email if you cannot use the
+app, are on the
+<a href="https://cuong02ct.github.io/NTC_EduLab_Policy/galaxy-slots/pages/account-deletion.html">account
+and data deletion page</a>. Purchase records held by Google Play are governed by
+Google's policies and are not deleted by deleting your Galaxy Slots account; the
+Full Unlock remains tied to your Google Play account and can be restored.</p>
 
-<h2>Children</h2>
-<p>The App is not directed to children under 13, and we do not knowingly collect personal
-data from children under 13.</p>
+<h2>6. Age</h2>
+<p>Galaxy Slots is a simulated-gambling game intended for users aged 13 and over and
+is not directed at children under 13. We do not knowingly collect personal data
+from children under 13.</p>
 
-<h2>Changes to this policy</h2>
-<p>If we change this policy, we will update this page and its effective date.</p>
+<h2>7. Security and retention</h2>
+<p>Synced data is kept while your account exists so sync can work, and is deleted
+when you delete your cloud data or account (§5). No system is perfectly secure;
+please keep your Google account secure, as it protects your synced game state.</p>
 
-<h2>Contact</h2>
-<p>Questions about this policy or your data: <a href="mailto:ntcuongjp@gmail.com">ntcuongjp@gmail.com</a></p>
+<h2>8. Changes</h2>
+<p>If this policy changes materially, we will update the effective date above and,
+where appropriate, note the change in the app or store listing.</p>
+
+<h2>9. Contact</h2>
+<p>Questions or privacy requests: <strong><a href="mailto:ntcuongjp@gmail.com">ntcuongjp@gmail.com</a></strong></p>
 </body>
 </html>
